@@ -4,14 +4,14 @@
     "href": "index.html",
     "title": "Carrie Brown, MS, MA",
     "section": "",
-    "text": "Welcome!\n\nI’m Carrie, a biostatistician and statistical programmer with 10+ years of experience in clinical trials, public health, nutrition, and pharmaceutical research. I enjoy applying and developing statistical approaches to address challenging research questions and contribute to research that can improve people’s lives.\nI have supported statistical deliverables throughout the full clinical study lifecycle, from study start-up through clinical study report (CSR) submission, and have contributed to 30+ peer-reviewed publications.\n\nLearn More\nDownload my CV or visit the **About Me** page to learn more about my background and experience.\nYou can also view my Google Scholar bibliography and explore my portfolio page for examples of statistical work."
+    "text": "Welcome!\n\nI’m Carrie, a biostatistician and statistical programmer with 10+ years of experience in clinical trials, public health, nutrition, and pharmaceutical research. I enjoy applying and developing statistical approaches to address challenging research questions and contribute to research that can improve people’s lives.\nI have supported statistical deliverables throughout the full clinical study life cycle, from study start-up through clinical study report (CSR) submission, and have contributed to 30+ peer-reviewed publications.\n\nLearn More\nDownload my CV or visit the **About Me** page to learn more about my background and experience.\nYou can also view my Google Scholar Profile and explore my portfolio page for examples of statistical work."
   },
   {
     "objectID": "portfolio.html",
     "href": "portfolio.html",
     "title": "Portfolio",
     "section": "",
-    "text": "Here you’ll find selected projects demonstrating my experience with statistical analysis, data science, and programming.\nNote that these are all personal projects created for the purpose of this website. Please check out My Publications for more examples of my published work.\n\n\n\n\nR | Survey-weighted regression | Data visualization\nAn analysis of the 2023 Youth Risk Behavior Survey examining the relationship between social media use and mental health among adolescents.\nView project →\n\n\n\n\nR | Statistical modeling | Data visualization\nComing soon…"
+    "text": "Here you’ll find selected projects demonstrating my experience with statistical analysis, data science, and programming.\nNote that these are all personal projects created for the purpose of this website. Please check out my publications on my Google Scholar Profile for examples of my published work."
   },
   {
     "objectID": "portfolio.html#projects",
@@ -26,5 +26,12 @@
     "title": "About Me",
     "section": "",
     "text": "I’m Carrie, a biostatistician and statistical programmer with 10+ years experience in clinical trials, public health, nutrition, and pharmaceutical research, including 5+ years leading global teams and mentoring junior biostatisticians. I have supported statistical deliverables throughout the full study lifecycle, from study start-up to clinical study report (CSR) submissions, and contributed to 30+ peer-reviewed publications.\n\nCore Expertise\n\nStatistical Analysis: Parametric/non-parametric modeling, correlated data analysis, MMRM, survival analysis, multiple imputation, reliability/validity analyses\nStatistical Programming: SAS 9.4 (Base, STAT, ODS, GRAPHICS, Macro, SQL), R/R Studio; reproducible workflows for efficient analysis and reporting\nStudy Design & Analysis: Randomized controlled trials, open-label studies, long-term observational research; power/sample size calculations; design of statistical methods for protocols, SAPs, and grant submissions; estimands for primary/secondary endpoints\nManuscript Preparation: Statistical analysis, literature reviews, drafting methods/results, tables/figures\n\n\n\nKey Research & Therapeutic Areas\n\nNeurology: Major Depressive Disorder, Epilepsy\nRare Diseases: DMD, Angelman syndrome\nOphthalmology: AMD, Diabetes-Related Macular Edema\nInfectious Diseases: COVID-19, Influenza, ZIKA\nOther: Osteoarthritis/Pain Management, Nutrition"
+  },
+  {
+    "objectID": "portfolio.html#r-programming-projects",
+    "href": "portfolio.html#r-programming-projects",
+    "title": "Portfolio",
+    "section": "R Programming Projects",
+    "text": "R Programming Projects\n\nYouth Risk Behavior Survey: Social Media & Mental Health\nR | Survey-weighted regression | Data visualization\nAn analysis of the 2023 Youth Risk Behavior Survey examining the relationship between social media use and mental health among adolescents.\nView project →\n\n\n\nProject Two\nR | Statistical modeling | Data visualization\nComing soon…"
   }
 ]
