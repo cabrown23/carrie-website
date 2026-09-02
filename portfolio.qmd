@@ -1,0 +1,33 @@
+  ---
+title: "Portfolio"
+---
+
+# Portfolio
+
+Here you'll find selected projects demonstrating my experience
+with statistical analysis, data science, and programming.
+
+Note that these are all personal projects created for the purpose of this website. Please check out My Publications for more examples of my published work. 
+
+## Projects
+
+### Youth Risk Behavior Survey: Social Media & Mental Health
+
+**R | Survey-weighted regression | Data visualization**
+
+An analysis of the 2023 Youth Risk Behavior Survey examining
+the relationship between social media use and mental health
+among adolescents.
+
+[View project →](#)
+
+---
+
+### Project Two
+
+**R | Statistical modeling | Data visualization**
+
+Coming soon...
+
+---
+

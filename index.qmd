@@ -1,0 +1,30 @@
+---
+title: "Carrie Brown, MS, MA"
+subtitle: "Experienced Biostatistician and Certified SAS Programmer"
+editor: 
+  markdown: 
+    wrap: 72
+---
+
+# Welcome!
+
+![](images/carrie-pic.jpeg){.about-image}
+
+I’m Carrie, a biostatistician and statistical programmer with 10+ years
+of experience in clinical trials, public health, nutrition, and
+pharmaceutical research. I enjoy applying and developing statistical
+approaches to address challenging research questions and contribute to
+research that can improve people’s lives.
+
+I have supported statistical deliverables throughout the full clinical
+study lifecycle, from study start-up through clinical study report (CSR)
+submission, and have contributed to 30+ peer-reviewed publications.
+
+### Learn More
+
+Download my CV or visit the \*\*About Me\*\* page to learn more about my
+background and experience.
+
+You can also view my [Google Scholar
+bibliography](https://scholar.google.com/citations?hl=en&user=sLYPmQEAAAAJ)
+and explore my portfolio page for examples of statistical work.

@@ -1,0 +1,20 @@
+---
+title: "About Me"
+---
+
+I'm Carrie, a biostatistician and statistical programmer with 10+ years experience in clinical trials, public health, nutrition, and pharmaceutical research, including 5+ years leading global teams and mentoring junior biostatisticians. I have supported statistical deliverables throughout the full study lifecycle, from study start-up to clinical study report (CSR) submissions, and contributed to 30+ peer-reviewed publications.
+
+#### **Core Expertise**
+
+- [Statistical Analysis]{.underline}: Parametric/non-parametric modeling, correlated data analysis, MMRM, survival analysis, multiple imputation, reliability/validity analyses
+- [Statistical Programming]{.underline}: SAS 9.4 (Base, STAT, ODS, GRAPHICS, Macro, SQL), R/R Studio; reproducible workflows for efficient analysis and reporting
+- [Study Design & Analysi]{.underline}s: Randomized controlled trials, open-label studies, long-term observational research; power/sample size calculations; design of statistical methods for protocols, SAPs, and grant submissions; estimands for primary/secondary endpoints
+- [Manuscript Preparation]{.underline}: Statistical analysis, literature reviews, drafting methods/results, tables/figures
+
+#### **Key Research & Therapeutic Areas**
+
+- Neurology: Major Depressive Disorder, Epilepsy
+- Rare Diseases: DMD, Angelman syndrome
+- Ophthalmology: AMD, Diabetes-Related Macular Edema
+- Infectious Diseases: COVID-19, Influenza, ZIKA
+- Other: Osteoarthritis/Pain Management, Nutrition
