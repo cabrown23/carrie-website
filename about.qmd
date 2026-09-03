@@ -2,14 +2,36 @@
 title: "About Me"
 ---
 
-I'm Carrie, a biostatistician and statistical programmer with 10+ years experience in clinical trials, public health, nutrition, and pharmaceutical research, including 5+ years leading global teams and mentoring junior biostatisticians. I have supported statistical deliverables throughout the full study lifecycle, from study start-up to clinical study report (CSR) submissions, and contributed to 30+ peer-reviewed publications.
+I'm Carrie, a biostatistician and statistical programmer with 10+ years of experience in clinical trials, public health, nutrition, and pharmaceutical research, including 5+ years leading global teams and mentoring junior biostatisticians. I have supported statistical deliverables throughout the full study lifecycle, from study start-up to clinical study report (CSR) submissions, and contributed to 30+ peer-reviewed publications.
+
+[Download my CV](documents/Carrie-Brown-CV.pdf)
 
 #### **Core Expertise**
 
 - [Statistical Analysis]{.underline}: Parametric/non-parametric modeling, correlated data analysis, MMRM, survival analysis, multiple imputation, reliability/validity analyses
-- [Statistical Programming]{.underline}: SAS 9.4 (Base, STAT, ODS, GRAPHICS, Macro, SQL), R/R Studio; reproducible workflows for efficient analysis and reporting
-- [Study Design & Analysi]{.underline}s: Randomized controlled trials, open-label studies, long-term observational research; power/sample size calculations; design of statistical methods for protocols, SAPs, and grant submissions; estimands for primary/secondary endpoints
+- [Statistical Programming]{.underline}: SAS 9.4 (Base, STAT, ODS, GRAPHICS, Macro, SQL), R/RStudio; reproducible workflows for efficient analysis and reporting
+- [Study Design & Analysi]{.underline}s: Randomized controlled trials, open-label studies, long-term observational research; power/sample size calculations; design of statistical methods for protocols, SAPs, grant submissions; estimands for primary/secondary endpoints
 - [Manuscript Preparation]{.underline}: Statistical analysis, literature reviews, drafting methods/results, tables/figures
+
+#### **Professional Experience**
+
+**Emmes — Biostatistician Manager** *Jun 2017–Mar 2025*
+
+During my nearly eight years at Emmes, I provided statistical leadership for randomized clinical trials, observational studies, and assessment tool development across therapeutic areas including ophthalmology, neurology, and rare diseases. My responsibilities included protocol review, study startup, sample size determination, randomization plans, statistical analysis plans, SAS programming, preparation of CDISC-compliant datasets and TFLs for regulatory submissions, and CSR and DSMB report preparation.
+
+I regularly collaborated with sponsors and cross-functional teams to develop statistical strategies that supported successful study execution and regulatory compliance. I also mentored junior statisticians and led global biostatistics teams, ensuring high-quality deliverables were completed on schedule while fostering collaboration across geographically distributed teams.
+
+**Clinical Epidemiology Research & Training Unit, Boston University — Biostatistics Research Fellow** *Sep 2015–Jun 2017*
+
+Conducted statistical analyses for clinical trials, multicenter cohort studies, and other research initiatives focused on osteoarthritis and pain management.
+
+**Jean Mayer USDA Human Nutrition Research Center on Aging, Tufts University — Statistician/SAS Programmer, Energy Metabolism Lab** *Dec 2014–Aug 2015*
+
+Conducted study design, statistical analysis, and manuscript preparation for nutrition research. Advised researchers on statistical methods and provided workshops on statistical best practices using SAS and Excel.
+
+**Tufts Center for the Study of Drug Development — Research Analyst/SAS Programmer** *May 2014–Dec 2014*
+
+Provided SAS programming and statistical analysis for drug development research. Developed presentation-ready reports and participated in industry roundtables with representatives from leading pharmaceutical companies.
 
 #### **Key Research & Therapeutic Areas**
 
@@ -18,3 +40,15 @@ I'm Carrie, a biostatistician and statistical programmer with 10+ years experien
 - Ophthalmology: AMD, Diabetes-Related Macular Edema
 - Infectious Diseases: COVID-19, Influenza, ZIKA
 - Other: Osteoarthritis/Pain Management, Nutrition
+
+#### **Selected Publications**
+
+[View my complete publication record on Google Scholar](https://scholar.google.com/citations?hl=en&user=sLYPmQEAAAAJ)
+
+**Brown C**, Meador KJ, Pennell PB, Matthews AG. (2024). Prospective observational study design and analysis. In: Chiang S, Rao VR, Vannucci M, editors. *Statistical Methods in Epilepsy*. Boca Raton, FL: CRC Press; 331–352.
+
+Raison CL, Sanacora G, Woolley J, Heinzerling K, Dunlop BW, Brown RT, Kakar R, Hassman M, Trivedi RP, Robison R, Gukasyan N, Nayak SM, Hu X, O'Donnell KC, Kelmendi B, Sloshower J, Penn AD, Bradley E, Kelly DF, Mletzko T, Nicholas CR, Hutson PR, Tarpley G, Utzinger M, Lenoch K, Warchol K, Gapasin T, Davis MC, Nelson-Douthit C, Wilson S, **Brown C**, Linton W, Ross S, Griffiths RR. (2023). Single-Dose Psilocybin Treatment for Major Depressive Disorder: A Randomized Clinical Trial. *JAMA*, 330(9), 843–853.
+
+Meador KJ, Cohen MJ, Loring DW, Matthews AG, **Brown C**, Robalino CP, Birnbaum AK, Voinescu PE, Kalayjian LA, Gerard EE, Gedzelman ER. (2023). Cognitive outcomes at age 3 years in children with fetal exposure to antiseizure medications (MONEAD study) in the USA: a prospective, observational cohort study. *The Lancet Neurology*, 22(8), 712–722.
+
+Pennell PB, French JA, May RC, Gerard E, Kalayjian L, Penovich P, Gedzelman E, Cavitt J, Hwang S, Pack AM, Sam M, Miller J, Wilson S, **Brown C**, Birnbaum A, Meador L. (2020). Changes in Seizure Frequency and Antiepileptic Therapy during Pregnancy. *New England Journal of Medicine*, 383(26), 2547–2556.

@@ -13,18 +13,23 @@ editor:
 I’m Carrie, a biostatistician and statistical programmer with 10+ years
 of experience in clinical trials, public health, nutrition, and
 pharmaceutical research. I enjoy applying and developing statistical
-approaches to address challenging research questions and contribute to
-research that can improve people’s lives.
+approaches to address challenging health-related research questions and
+contribute to research that can make a meaningful difference in people’s
+lives.
 
 I have supported statistical deliverables throughout the full clinical
-study life cycle, from study start-up through clinical study report (CSR)
-submission, and have contributed to 30+ peer-reviewed publications.
+study life cycle, from study start-up through clinical study report
+(CSR) submission, and have contributed to 30+ peer-reviewed
+publications. In addition to conducting statistical analyses, I have led
+statistical programming and analysis activities and collaborated with
+multidisciplinary teams across global clinical research programs.
 
 ### Learn More
 
-Download my CV or visit the \*\*About Me\*\* page to learn more about my
-background and experience.
+[Download my CV](documents/Carrie-Brown-CV.pdf) or visit my [About
+Me](about.qmd) page to learn more about my background and experience.
 
 You can also view my [Google Scholar
 Profile](https://scholar.google.com/citations?hl=en&user=sLYPmQEAAAAJ)
-and explore my portfolio page for examples of statistical work.
+and explore my [Portfolio](portfolio.qmd) for examples of statistical
+work.
