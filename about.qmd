@@ -4,7 +4,7 @@ title: "About Me"
 
 I'm Carrie, a biostatistician and statistical programmer with 10+ years of experience in clinical trials, public health, nutrition, and pharmaceutical research, including 5+ years leading global teams and mentoring junior biostatisticians. I have supported statistical deliverables throughout the full study lifecycle, from study start-up to clinical study report (CSR) submissions, and contributed to 30+ peer-reviewed publications.
 
-[Download my CV](documents/Carrie-Brown-CV.pdf)
+[Download my CV](documents/Brown_Carrie_CV.pdf){target="_blank"}
 
 #### **Core Expertise**
 
@@ -43,7 +43,7 @@ Provided SAS programming and statistical analysis for drug development research.
 
 #### **Selected Publications**
 
-[View my complete publication record on Google Scholar](https://scholar.google.com/citations?hl=en&user=sLYPmQEAAAAJ)
+[View my complete publication record on Google Scholar](https://scholar.google.com/citations?hl=en&user=sLYPmQEAAAAJ){target="_blank"}
 
 **Brown C**, Meador KJ, Pennell PB, Matthews AG. (2024). Prospective observational study design and analysis. In: Chiang S, Rao VR, Vannucci M, editors. *Statistical Methods in Epilepsy*. Boca Raton, FL: CRC Press; 331–352.
 

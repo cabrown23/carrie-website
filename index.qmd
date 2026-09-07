@@ -26,10 +26,10 @@ multidisciplinary teams across global clinical research programs.
 
 ### Learn More
 
-[Download my CV](documents/Carrie-Brown-CV.pdf) or visit my [About
+[Download my CV](documents/Brown_Carrie_CV.pdf){target="_blank"} or visit my [About
 Me](about.qmd) page to learn more about my background and experience.
 
 You can also view my [Google Scholar
-Profile](https://scholar.google.com/citations?hl=en&user=sLYPmQEAAAAJ)
+Profile](https://scholar.google.com/citations?hl=en&user=sLYPmQEAAAAJ){target="_blank"}
 and explore my [Portfolio](portfolio.qmd) for examples of statistical
 work.

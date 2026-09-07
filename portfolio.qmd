@@ -4,7 +4,7 @@ title: "Portfolio"
 
 Here you'll find selected projects demonstrating my experience with statistical analysis, data science, and programming.
 
-Note that these are all personal projects created for the purpose of this website. Please check out my publications on my [Google Scholar Profile](https://scholar.google.com/citations?hl=en&user=sLYPmQEAAAAJ) for examples of my published work.
+Note that these are all personal projects created for the purpose of this website. Please check out my publications on my [Google Scholar Profile](https://scholar.google.com/citations?hl=en&user=sLYPmQEAAAAJ){target="_blank"} for examples of my published work.
 
 ## R Programming Projects
 
